@@ -93,6 +93,14 @@ export default function Footer() {
             <Link to="/legal/refund"  className="hover:text-ink transition">Refund Policy</Link>
           </div>
 
+          {/* Products I build and run. */}
+          <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted">
+            <span>Also by me:</span>
+            <a href="https://gharhisab.in/" target="_blank" rel="noopener" className="hover:text-ink transition">GharHisab, a family budget app for India</a>
+            <span aria-hidden>·</span>
+            <a href="https://namastepos.in/" target="_blank" rel="noopener" className="hover:text-ink transition">NamastePOS, restaurant billing software</a>
+          </div>
+
           <div className="mt-6 pt-6 flex flex-wrap items-center justify-between gap-3 text-xs text-muted">
             <span>{fill(footerCopy.copyright, values)}</span>
             <span className="font-mono">{footerCopy.versionTag}</span>
